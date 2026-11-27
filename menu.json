@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "nama": "Nasi Goreng Spesial",
+    "harga": 22000,
+    "kategori": "Makanan",
+    "deskripsi": "Nasi goreng bumbu rempah dengan topping telur mata sapi, suwiran ayam, dan kerupuk."
+  },
+  {
+    "id": 2,
+    "nama": "Ayam Geprek Sambal Bawang",
+    "harga": 18000,
+    "kategori": "Makanan",
+    "deskripsi": "Ayam goreng tepung renyah yang digeprek dengan sambal bawang pedas gurih dan nasi hangat."
+  },
+  {
+    "id": 3,
+    "nama": "Mie Ayam Bakso",
+    "harga": 16000,
+    "kategori": "Makanan",
+    "deskripsi": "Mie kenyal dengan topping ayam kecap gurih, sawi hijau, dan dua butir bakso sapi."
+  },
+  {
+    "id": 4,
+    "nama": "Es Teh Manis",
+    "harga": 5000,
+    "kategori": "Minuman",
+    "deskripsi": "Teh melati seduh segar dengan takaran gula pas dan es batu yang menyegarkan."
+  },
+  {
+    "id": 5,
+    "nama": "Kopi Susu Gula Aren",
+    "harga": 15000,
+    "kategori": "Minuman",
+    "deskripsi": "Perpaduan espresso robusta, susu segar, dan manis legit gula aren asli."
+  },
+  {
+    "id": 6,
+    "nama": "Es Jeruk Peras",
+    "harga": 8000,
+    "kategori": "Minuman",
+    "deskripsi": "Sari jeruk peras murni tanpa pemanis buatan, disajikan dingin."
+  },
+  {
+    "id": 7,
+    "nama": "Kentang Goreng",
+    "harga": 12000,
+    "kategori": "Camilan",
+    "deskripsi": "Potongan kentang goreng renyah di luar dan lembut di dalam, disajikan dengan saus sambal."
+  },
+  {
+    "id": 8,
+    "nama": "Pisang Bakar Cokelat Keju",
+    "harga": 14000,
+    "kategori": "Camilan",
+    "deskripsi": "Pisang kepok bakar dengan taburan keju parut melimpah dan susu kental manis cokelat."
+  }
+]

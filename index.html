@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Menu Kafe - Praktikum AJAX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>Menu Kafe Kampus</h1>
+    <p>Pilih hidangan dan minuman favorit Anda</p>
+  </header>
+
+  <main class="container">
+    <!-- Kontrol Filter & Fitur Tambahan -->
+    <section class="controls">
+      <!-- Filter Kategori -->
+      <div class="filter-buttons" id="filter-container">
+        <button class="filter-btn active" data-kategori="Semua">Semua</button>
+        <button class="filter-btn" data-kategori="Makanan">Makanan</button>
+        <button class="filter-btn" data-kategori="Minuman">Minuman</button>
+        <button class="filter-btn" data-kategori="Camilan">Camilan</button>
+      </div>
+
+      <!-- Fitur Tambahan: Pencarian & Urutkan Harga -->
+      <div class="extra-features">
+        <input type="text" id="search-input" placeholder="Cari nama menu...">
+        <select id="sort-select">
+          <option value="default">Urutkan: Default</option>
+          <option value="termurah">Harga: Termurah</option>
+          <option value="termahal">Harga: Termahal</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Info Jumlah Menu yang Ditampilkan -->
+    <p class="menu-info" id="menu-count">Memuat daftar menu...</p>
+
+    <!-- Wadah Daftar Menu (Diisi via DOM JavaScript) -->
+    <section class="menu-grid" id="menu-container"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
